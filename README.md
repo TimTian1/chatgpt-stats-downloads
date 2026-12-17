@@ -1,5 +1,7 @@
 # ChatGPT 消息统计
 
+**作者 [TimTian](https://github.com/TimTian1)** · © 2026 TimTian · [源码](https://github.com/TimTian1/chatgpt-stats-macos) · [版权说明](COPYRIGHT.md)
+
 按天统计你在 ChatGPT 发送的消息条数，查看趋势并导出数据。这是一款独立开发的工具，与 OpenAI 无隶属关系。
 
 ## 下载安装包
